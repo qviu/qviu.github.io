@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QViu</title>
-<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, serta Michael.asia untuk review produk. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
+<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, serta lokapasar.com untuk jual beli produk lokal. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
 <meta name="description" content="QViu membuat aplikasi web yang ringan dan berguna untuk pengguna Indonesia. Lihat screenshot dan penjelasan setiap aplikasi.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e4ef00'/%3E%3Cstop offset='1' stop-color='%23238a1c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='30' cy='30' r='21' fill='none' stroke='url(%23g)' stroke-width='10'/%3E%3Cpath d='M30 40c10-10 22-6 30 12-12-4-20-2-30-12z' fill='%23c6e000'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,7 +150,7 @@ footer .logo .viu{fill:#d4e600}
  <div class="wrap">
   <div>
    <h1>Aplikasi web yang ringan, cepat, dan berguna setiap hari.</h1>
-   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, sampai situs review produk. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
+   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, sampai marketplace produk lokal. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
    <div class="btns">
     <a class="btn lime" href="#aplikasi">Lihat aplikasi</a>
     <a class="btn ghost" href="#tentang">Cara kami bekerja</a>
@@ -232,7 +232,11 @@ const apps=[
  {name:"Michael.asia",url:"https://michael.asia",tag:"Situs review produk",
   desc:"Info dan review independen tentang kartu kredit, reksa dana, ponsel, router, laptop, dan produk lainnya untuk pembaca Indonesia, ditulis dengan kelebihan dan kekurangannya.",
   feat:["Review dengan tabel spesifikasi yang konsisten per kategori","Bandingkan 2–4 produk berdampingan","Kalkulator estimasi poin, Reward, dan miles kartu kredit","Promo berlaku, berita terkini, skrining saham, dan kalender dividen"],
-  shots:[["m","michael.jpg","Beranda dan pencarian review"],["m","michael-kalk.jpg","Kalkulator estimasi poin"],["m","michael-banding.jpg","Bandingkan produk"],["d","michael-desk.jpg","Tampilan desktop"]]}
+  shots:[["m","michael.jpg","Beranda dan pencarian review"],["m","michael-kalk.jpg","Kalkulator estimasi poin"],["m","michael-banding.jpg","Bandingkan produk"],["d","michael-desk.jpg","Tampilan desktop"]]},
+ {name:"lokapasar.com",url:"https://lokapasar.com",tag:"Marketplace produk lokal",
+  desc:"Tempat jual beli produk lokal Indonesia dari UMKM dan perajin di seluruh Nusantara. Pembeli belanja dengan aman, penjual bisa membuka toko gratis dan langsung menayangkan produknya.",
+  feat:["Buka toko gratis, tanpa biaya pembukaan toko","Pembayaran QRIS dengan dana ditahan sampai pesanan diterima","Ongkos kirim dihitung otomatis dari provinsi penjual ke pembeli, kurir reguler hingga instan","Kategori, pencarian produk, toko, atau kota, serta ulasan dan rating pembeli"],
+  shots:[["m","lokapasar.jpg","Beranda dan pencarian produk"],["m","lokapasar-fitur.jpg","Pembayaran aman dan pengiriman"],["d","lokapasar-desk.jpg","Tampilan desktop dengan kategori"]]}
 ];
 const el=document.getElementById('apps');
 el.innerHTML=apps.map((a,i)=>`
