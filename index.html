@@ -60,7 +60,7 @@ header nav a:hover{background:var(--line)}
 .phone.a{left:6%;top:12%;transform:rotate(-7deg)}
 .phone.b{left:38%;top:2%;z-index:2}
 .phone.c{left:68%;top:14%;transform:rotate(7deg)}
-.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
 .stats b{display:block;font:900 clamp(28px,3vw,38px)/1 Nunito,sans-serif;color:var(--lime)}
 .stats span{font-size:15px;color:#cfe3a6}
 
@@ -156,6 +156,7 @@ footer .logo .viu{fill:#d4e600}
     <a class="btn ghost" href="#tentang">Cara kami bekerja</a>
    </div>
    <div class="stats">
+    <div><b>5.104</b><span>produk di e-Buy.id</span></div>
     <div><b>86.628</b><span>barang di katalog toko.info</span></div>
     <div><b>26</b><span>merek suku cadang</span></div>
     <div><b>17</b><span>review di Michael.asia</span></div>
