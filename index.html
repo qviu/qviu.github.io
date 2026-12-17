@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QViu</title>
-<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, snpmb.com untuk info masuk PTN, serta Nggak. untuk jurnal penolakan kebiasaan. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
+<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti buy.id untuk domain, pulsa, dan hosting, toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, snpmb.com untuk info masuk PTN, serta Nggak. untuk jurnal penolakan kebiasaan. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
 <meta name="description" content="QViu membuat aplikasi web yang ringan dan berguna untuk pengguna Indonesia. Lihat screenshot dan penjelasan setiap aplikasi.">
 <link rel="icon" href="img/q.png" type="image/png">
 <link rel="apple-touch-icon" href="img/q.png">
@@ -146,7 +146,7 @@ footer a{color:var(--lime)}
  <div class="wrap">
   <div>
    <h1>Aplikasi web yang ringan, cepat, dan berguna setiap hari.</h1>
-   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, panduan kuliner, info masuk perguruan tinggi, sampai pelacak kebiasaan. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
+   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari layanan domain dan hosting, katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, panduan kuliner, info masuk perguruan tinggi, sampai pelacak kebiasaan. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
    <div class="btns">
     <a class="btn lime" href="#aplikasi">Lihat aplikasi</a>
     <a class="btn ghost" href="#tentang">Cara kami bekerja</a>
@@ -218,10 +218,14 @@ footer a{color:var(--lime)}
 <script>
 {
 const apps=[
+ {name:"buy.id",url:"https://buy.id",tag:"Domain, pulsa & hosting",
+  desc:"Satu platform untuk mengurus identitas digital dan kebutuhan harian: domain .id resmi, isi ulang pulsa semua operator, sampai hosting yang siap dipakai dalam hitungan menit. Reseller resmi domain .id dengan proses instan 24 jam.",
+  feat:["Cek ketersediaan domain langsung dari beranda, mulai Rp24.000/tahun","Ekstensi .id, .co.id, .or.id, .web.id, .my.id, .biz.id, .ai.id, dan lainnya, plus domain premium","Pulsa transfer untuk Telkomsel, Indosat Ooredoo Hutchison, dan XLSMART","Hosting SSD NVMe dengan SSL gratis, mulai Rp100.000/tahun, dan pengelolaan DNS"],
+  shots:[["m","buyid.jpg","Beranda dan cek domain"],["m","buyid-domain.jpg","Harga domain .id"],["m","buyid-pulsa.jpg","Pulsa semua operator"],["m","buyid-hosting.jpg","Paket hosting"],["d","buyid-desk.jpg","Tampilan desktop"]]},
  {name:"e-Buy",url:"https://e-buy.id",tag:"Isi ulang & produk digital",
   desc:"Isi ulang cepat tanpa perlu daftar: pulsa dan paket data, token PLN, bayar tagihan, e-wallet, voucher game, dan produk digital lainnya. Pilih produk, transfer dengan kode unik, dan pesanan terkirim otomatis begitu dana masuk.",
-  feat:["Pulsa, paket data, token PLN, tagihan, e-wallet, dan voucher game di satu halaman","Pembayaran via BI-FAST dengan kode unik, pesanan diproses otomatis","Filter operator, masa aktif, dan rentang harga untuk cepat menemukan nominal","Cek status pesanan dengan kode pesanan, tanpa akun"],
-  shots:[["m","ebuy.jpg","Pilih produk tanpa daftar"],["m","ebuy-nominal.jpg","Pilih nominal dan harga"],["d","ebuy-desk.jpg","Tampilan desktop"]]},
+  feat:["Ketik nomor HP, ID PLN, atau No. BPJS, lalu kategori dan produk dipilihkan otomatis","Pulsa, paket data, token PLN, tagihan, e-wallet, dan voucher game di satu halaman","Cari produk, saring operator dan rentang harga untuk cepat menemukan nominal","Transfer dengan kode unik, pesanan terkirim otomatis; cek status dengan kode pesanan"],
+  shots:[["m","ebuy.jpg","Isi nomor, produk dipilihkan otomatis"],["m","ebuy-nominal.jpg","Cari produk dan pilih nominal"],["d","ebuy-desk.jpg","Tampilan desktop"]]},
  {name:"toko.info",url:"https://www.toko.info",tag:"Katalog harga suku cadang",
   desc:"Cek Harga Eceran Tertinggi (HET) suku cadang kendaraan dari puluhan merek sekaligus. Ketik kode part atau nama barang, satu per baris, lalu harganya langsung tampil dari daftar resmi distributor.",
   feat:["Cari banyak kode part sekaligus, misalnya BELT TIMING atau kode OEM","Daftar HET per merek lengkap dengan tanggal mulai berlaku","Impor daftar harga baru dari Excel, CSV, PDF, atau foto (OCR di browser)","Cetak ke printer dot matrix atau cetak daftar harga"],
