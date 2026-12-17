@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QViu</title>
-<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, serta lokapasar.com untuk jual beli produk lokal. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
+<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, serta TahuTelor.com untuk panduan kuliner tahu telor. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
 <meta name="description" content="QViu membuat aplikasi web yang ringan dan berguna untuk pengguna Indonesia. Lihat screenshot dan penjelasan setiap aplikasi.">
 <link rel="icon" href="img/q.png" type="image/png">
 <link rel="apple-touch-icon" href="img/q.png">
@@ -146,7 +146,7 @@ footer a{color:var(--lime)}
  <div class="wrap">
   <div>
    <h1>Aplikasi web yang ringan, cepat, dan berguna setiap hari.</h1>
-   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, sampai marketplace produk lokal. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
+   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, sampai panduan kuliner. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
    <div class="btns">
     <a class="btn lime" href="#aplikasi">Lihat aplikasi</a>
     <a class="btn ghost" href="#tentang">Cara kami bekerja</a>
@@ -233,7 +233,15 @@ const apps=[
  {name:"lokapasar.com",url:"https://lokapasar.com",tag:"Marketplace produk lokal",
   desc:"Tempat jual beli produk lokal Indonesia dari UMKM dan perajin di seluruh Nusantara. Pembeli belanja dengan aman, penjual bisa membuka toko gratis dan langsung menayangkan produknya.",
   feat:["Buka toko gratis, tanpa biaya pembukaan toko","Pembayaran QRIS dengan dana ditahan sampai pesanan diterima","Ongkos kirim dihitung otomatis dari provinsi penjual ke pembeli, kurir reguler hingga instan","Kategori, pencarian produk, toko, atau kota, serta ulasan dan rating pembeli"],
-  shots:[["m","lokapasar.jpg","Beranda dan pencarian produk"],["m","lokapasar-fitur.jpg","Pembayaran aman dan pengiriman"],["d","lokapasar-desk.jpg","Tampilan desktop dengan kategori"]]}
+  shots:[["m","lokapasar.jpg","Beranda dan pencarian produk"],["m","lokapasar-fitur.jpg","Pembayaran aman dan pengiriman"],["d","lokapasar-desk.jpg","Tampilan desktop dengan kategori"]]},
+ {name:"MALANG.INFO",url:"https://malang.info",tag:"Wiki direktori Kota Malang",
+  desc:"Direktori tempat dan kalender kegiatan Kota Malang yang disusun bersama. Siapa pun bisa membaca; menambah dan menyunting entri cukup dengan akun.",
+  feat:["Direktori tempat per kategori: kuliner, wisata & sejarah, penginapan, pendidikan, ibadah, UMKM, dan lainnya","Saring per kecamatan: Klojen, Blimbing, Lowokwaru, Sukun, Kedungkandang","Kalender kegiatan bulanan dengan daftar acara yang akan datang dan arsip","Cari tempat, jalan, atau tag, plus kamus singkat Boso Walikan khas Malang"],
+  shots:[["m","malang.jpg","Direktori per kategori dan kecamatan"],["m","malang-kegiatan.jpg","Kalender kegiatan"],["d","malang-desk.jpg","Tampilan desktop"]]},
+ {name:"TahuTelor.com",url:"https://tahutelor.com",tag:"Panduan kuliner Malang",
+  desc:"Daftar penjual tahu telor dan tahu lontong di Kota Malang, lengkap dengan alamat, menu, dan harga. Datanya diambil dari MALANG.INFO, jadi setiap perbaikan di sana langsung ikut tampil di sini.",
+  feat:["14 tempat tahu telor dan tahu lontong tercatat, disaring per jenis","Harga mulai per tempat dan menu lengkap dengan harganya","Alamat, kecamatan, dan tombol buka di peta","Ulasan pembeli, dan entri bisa disunting lewat MALANG.INFO"],
+  shots:[["m","tahutelor.jpg","Daftar tempat dan harga"],["m","tahutelor-menu.jpg","Menu dan harga satu tempat"],["d","tahutelor-desk.jpg","Tampilan desktop"]]}
 ];
 const el=document.getElementById('apps');
 el.innerHTML=apps.map((a,i)=>`
