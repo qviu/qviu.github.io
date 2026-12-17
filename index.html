@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QViu</title>
-<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, serta TahuTelor.com untuk panduan kuliner tahu telor. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
+<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, serta snpmb.com untuk info masuk PTN. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
 <meta name="description" content="QViu membuat aplikasi web yang ringan dan berguna untuk pengguna Indonesia. Lihat screenshot dan penjelasan setiap aplikasi.">
 <link rel="icon" href="img/q.png" type="image/png">
 <link rel="apple-touch-icon" href="img/q.png">
@@ -146,7 +146,7 @@ footer a{color:var(--lime)}
  <div class="wrap">
   <div>
    <h1>Aplikasi web yang ringan, cepat, dan berguna setiap hari.</h1>
-   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, sampai panduan kuliner. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
+   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, panduan kuliner, sampai info masuk perguruan tinggi. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
    <div class="btns">
     <a class="btn lime" href="#aplikasi">Lihat aplikasi</a>
     <a class="btn ghost" href="#tentang">Cara kami bekerja</a>
@@ -241,7 +241,11 @@ const apps=[
  {name:"TahuTelor.com",url:"https://tahutelor.com",tag:"Panduan kuliner Malang",
   desc:"Daftar penjual tahu telor dan tahu lontong di Kota Malang, lengkap dengan alamat, menu, dan harga. Datanya diambil dari MALANG.INFO, jadi setiap perbaikan di sana langsung ikut tampil di sini.",
   feat:["14 tempat tahu telor dan tahu lontong tercatat, disaring per jenis","Harga mulai per tempat dan menu lengkap dengan harganya","Alamat, kecamatan, dan tombol buka di peta","Ulasan pembeli, dan entri bisa disunting lewat MALANG.INFO"],
-  shots:[["m","tahutelor.jpg","Daftar tempat dan harga"],["m","tahutelor-menu.jpg","Menu dan harga satu tempat"],["d","tahutelor-desk.jpg","Tampilan desktop"]]}
+  shots:[["m","tahutelor.jpg","Daftar tempat dan harga"],["m","tahutelor-menu.jpg","Menu dan harga satu tempat"],["d","tahutelor-desk.jpg","Tampilan desktop"]]},
+ {name:"snpmb.com",url:"https://snpmb.com",tag:"Portal info masuk PTN",
+  desc:"Portal informasi independen seputar SNPMB 2027: jalur SNBP, UTBK-SNBT, dan seleksi mandiri, lengkap dengan jadwal perkiraan, materi UTBK, biaya, KIP Kuliah, checklist dokumen, dan FAQ. Bukan situs resmi; pendaftaran tetap di snpmb.id.",
+  feat:["Ringkasan tiga jalur masuk PTN dan alur pendaftarannya","Hitung mundur ke pendaftaran SNBP, UTBK-SNBT, dan pelaksanaan UTBK","Jadwal perkiraan 2027 berdampingan dengan jadwal resmi 2026","Checklist persiapan dokumen yang progresnya tersimpan di browser"],
+  shots:[["m","snpmb.jpg","Beranda portal info"],["m","snpmb-jadwal.jpg","Jadwal SNPMB"],["m","snpmb-checklist.jpg","Checklist persiapan"],["d","snpmb-desk.jpg","Tampilan desktop dengan hitung mundur"]]}
 ];
 const el=document.getElementById('apps');
 el.innerHTML=apps.map((a,i)=>`
