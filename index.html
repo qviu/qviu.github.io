@@ -189,10 +189,7 @@ footer a{color:var(--lime)}
   </div>
   <div id="apps"></div>
   <div class="clients">
-   <div class="cl-list">
-    <a class="klien" href="https://gereja.info" rel="noopener" title="Situs klien: gereja.info">gereja.info</a>
-    <a class="klien" href="https://deuterokanonika.com" rel="noopener" title="Situs klien: deuterokanonika.com">deuterokanonika.com</a>
-   </div>
+   <div class="cl-list" id="clients"></div>
   </div>
  </div>
 </section>
@@ -320,6 +317,11 @@ el.innerHTML=apps.map((a,i)=>`
   </div>
  </article>`).join('');
 {const n=apps.filter(a=>a.repo).length;document.getElementById('repo-count').textContent=n+' dari '+apps.length+' aplikasi';}
+// Situs klien: urut per ekstensi (.com sebelum .info), lalu abjad nama domain.
+const clients=["gereja.info","deuterokanonika.com"];
+const ext=d=>d.slice(d.indexOf('.')+1);
+document.getElementById('clients').innerHTML=clients.slice().sort((a,b)=>ext(a).localeCompare(ext(b))||a.localeCompare(b))
+ .map(d=>`<a class="klien" href="https://${d}" rel="noopener" title="Situs klien: ${d}">${d}</a>`).join('');
 const go=(s,d)=>{const f=s.querySelector('figure');const w=f?f.offsetWidth+16:300;s.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(b)go(document.getElementById(b.dataset.s),+b.dataset.d)});
 el.addEventListener('keydown',e=>{const s=e.target.closest('.shots');if(!s)return;if(e.key==='ArrowRight'){e.preventDefault();go(s,1)}if(e.key==='ArrowLeft'){e.preventDefault();go(s,-1)}});
