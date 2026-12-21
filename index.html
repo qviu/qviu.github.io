@@ -100,9 +100,10 @@ header nav a:hover{background:var(--line)}
 .nav-g button:hover{border-color:var(--green)}
 .clients{border-top:2px solid var(--line);padding-top:clamp(28px,4vw,52px)}
 .cl-list{display:flex;flex-wrap:wrap;gap:10px}
-.klien{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:16px;padding:8px 16px;border-radius:999px;background:var(--deep);color:#fff;text-decoration:none}
+.klien{display:inline-flex;align-items:center;font-weight:800;font-size:16px;padding:8px 16px;border-radius:999px;background:var(--deep);color:#fff;text-decoration:none}
 .klien:hover{background:#13762f}
-.klien svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.klien:nth-child(even){background:var(--lime);color:#173d0f}
+.klien:nth-child(even):hover{background:#c2d400}
 
 /* about */
 .about{background:var(--deep);color:#eef7d4}
@@ -189,8 +190,8 @@ footer a{color:var(--lime)}
   <div id="apps"></div>
   <div class="clients">
    <div class="cl-list">
-    <a class="klien" href="https://gereja.info" rel="noopener" title="Situs klien: gereja.info"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>gereja.info</a>
-    <a class="klien" href="https://deuterokanonika.com" rel="noopener" title="Situs klien: deuterokanonika.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>deuterokanonika.com</a>
+    <a class="klien" href="https://gereja.info" rel="noopener" title="Situs klien: gereja.info">gereja.info</a>
+    <a class="klien" href="https://deuterokanonika.com" rel="noopener" title="Situs klien: deuterokanonika.com">deuterokanonika.com</a>
    </div>
   </div>
  </div>
