@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QViu</title>
-<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti buy.id untuk domain, pulsa, dan hosting, toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, snpmb.com untuk info masuk PTN, serta Nggak. untuk jurnal penolakan kebiasaan. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
+<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti buy.id untuk domain, pulsa, dan hosting, toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, snpmb.com untuk info masuk PTN, Nggak. untuk jurnal penolakan kebiasaan, mandarin.id dan korean.id untuk belajar bahasa, privat.id untuk pesan rahasia, serta saya.ng untuk kartu nama digital. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
 <meta name="description" content="QViu membuat aplikasi web yang ringan dan berguna untuk pengguna Indonesia. Lihat screenshot dan penjelasan setiap aplikasi.">
 <link rel="icon" href="img/q.png" type="image/png">
 <link rel="apple-touch-icon" href="img/q.png">
@@ -146,7 +146,7 @@ footer a{color:var(--lime)}
  <div class="wrap">
   <div>
    <h1>Aplikasi web yang ringan, cepat, dan berguna setiap hari.</h1>
-   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari layanan domain dan hosting, katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, panduan kuliner, info masuk perguruan tinggi, sampai pelacak kebiasaan. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
+   <p class="lead">QViu merancang dan membangun aplikasi web berbahasa Indonesia, dari layanan domain dan hosting, katalog harga suku cadang untuk toko onderdil, layanan isi ulang pulsa dan produk digital, situs review produk, marketplace produk lokal, direktori kota, panduan kuliner, info masuk perguruan tinggi, pelacak kebiasaan, kursus bahasa, pesan privat, sampai kartu nama digital. Di sini Anda bisa melihat screenshot dan penjelasan setiap aplikasinya.</p>
    <div class="btns">
     <a class="btn lime" href="#aplikasi">Lihat aplikasi</a>
     <a class="btn ghost" href="#tentang">Cara kami bekerja</a>
@@ -217,6 +217,7 @@ footer a{color:var(--lime)}
 
 <script>
 {
+// Michael.asia selalu di posisi paling bawah, sampai pemilik situs bilang lain.
 const apps=[
  {name:"buy.id",url:"https://buy.id",tag:"Domain, pulsa & hosting",
   desc:"Satu platform untuk mengurus identitas digital dan kebutuhan harian: domain .id resmi, isi ulang pulsa semua operator, sampai hosting yang siap dipakai dalam hitungan menit. Reseller resmi domain .id dengan proses instan 24 jam.",
@@ -250,6 +251,22 @@ const apps=[
   desc:"Portal informasi independen seputar SNPMB 2027: jalur SNBP, UTBK-SNBT, dan seleksi mandiri, lengkap dengan jadwal perkiraan, materi UTBK, biaya, KIP Kuliah, checklist dokumen, dan FAQ. Bukan situs resmi; pendaftaran tetap di snpmb.id.",
   feat:["Ringkasan tiga jalur masuk PTN dan alur pendaftarannya","Hitung mundur ke pendaftaran SNBP, UTBK-SNBT, dan pelaksanaan UTBK","Jadwal perkiraan 2027 berdampingan dengan jadwal resmi 2026","Checklist persiapan dokumen yang progresnya tersimpan di browser"],
   shots:[["m","snpmb.jpg","Beranda portal info"],["m","snpmb-jadwal.jpg","Jadwal SNPMB"],["m","snpmb-checklist.jpg","Checklist persiapan"],["d","snpmb-desk.jpg","Tampilan desktop dengan hitung mundur"]]},
+ {name:"mandarin.id",url:"https://mandarin.id",tag:"Kursus Mandarin gratis",
+  desc:"Belajar bahasa Mandarin dari nol, langsung dalam bahasa Indonesia: pinyin dan nada, hampir 5.000 kata HSK 1 sampai HSK 6, kartu hafalan, kuis, dan dialog sehari-hari. Setiap kata bisa didengar.",
+  feat:["Pinyin dan empat nada dengan latihan mendengar nada","4.992 kosakata HSK 1–6 dengan pinyin dan arti bahasa Indonesia","Setiap aksara diberi warna sesuai nadanya agar mudah diingat","Kartu hafalan, kuis, pelajaran, dan angka; kemajuan tersimpan di browser"],
+  shots:[["m","mandarin.jpg","Beranda kursus"],["m","mandarin-pinyin.jpg","Pinyin dan nada"],["m","mandarin-kosakata.jpg","Kosakata HSK 1–6"],["d","mandarin-desk.jpg","Tampilan desktop"]]},
+ {name:"korean.id",url:"https://korean.id",tag:"Kursus bahasa Korea gratis",
+  desc:"Belajar bahasa Korea dari nol, langsung dalam bahasa Indonesia: baca Hangeul dalam sehari, lalu kuasai kosakata, dialog sehari-hari, dan bentuk kata kerja dengan kartu hafalan dan kuis bersuara.",
+  feat:["Hangeul: konsonan, vokal, dan perangkai suku kata yang bisa didengar","Ubah teks Hangeul ke huruf Latin sesuai Romanisasi Revisi","Kosakata dengan arti bahasa Indonesia, kartu hafalan, dan kuis bersuara","Pelajaran dialog, konjugasi kata kerja, dan angka Korea"],
+  shots:[["m","korean.jpg","Beranda kursus"],["m","korean-hangeul.jpg","Belajar Hangeul"],["m","korean-kosakata.jpg","Kosakata"],["d","korean-desk.jpg","Tampilan desktop"]]},
+ {name:"privat.id",url:"https://privat.id",tag:"Pesan rahasia sekali baca",
+  desc:"Kirim teks atau gambar lewat satu tautan yang isinya hanya bisa dibuka sesuai aturan yang kamu tentukan: musnah sekali dibuka, bertahan beberapa hari, atau disimpan 30 hari dengan kunci kata sandi otomatis.",
+  feat:["Pesan teks hingga 20.000 karakter atau gambar hingga 5 MB","Pilih mode: musnah sekali dibuka, atau otomatis musnah dalam 1 jam sampai 14 hari","Kata sandi opsional untuk membuka pesan","Premium: simpan 30 hari dengan kata sandi otomatis, Rp1.000 per pesan lewat QRIS"],
+  shots:[["m","privat.jpg","Tulis pesan privat"],["m","privat-mode.jpg","Pilih kapan pesan musnah"],["d","privat-desk.jpg","Tampilan desktop"]]},
+ {name:"saya.ng",url:"https://saya.ng",tag:"Kartu nama digital",
+  desc:"Buat kartu nama digital dengan tautan pendek saya.ng/namamu. Isi nama, jabatan, WhatsApp, Instagram, LinkedIn, foto, dan bio singkat, lalu bagikan satu tautan.",
+  feat:["Tautan pribadi saya.ng/username","Nama, jabatan, WhatsApp, Instagram, LinkedIn, foto profil, dan bio","Verifikasi email dengan OTP, profil bisa diedit kapan saja","PIN akses opsional untuk melindungi kartu nama"],
+  shots:[["m","sayang.jpg","Buat kartu nama digital"],["d","sayang-desk.jpg","Tampilan desktop"]]},
  {name:"Michael.asia",url:"https://michael.asia",tag:"Situs review produk",
   desc:"Info dan review independen tentang kartu kredit, reksa dana, ponsel, router, laptop, dan produk lainnya untuk pembaca Indonesia, ditulis dengan kelebihan dan kekurangannya.",
   feat:["Review dengan tabel spesifikasi yang konsisten per kategori","Bandingkan 2–4 produk berdampingan","Kalkulator estimasi poin, Reward, dan miles kartu kredit","Promo berlaku, berita terkini, skrining saham, dan kalender dividen"],
