@@ -77,7 +77,6 @@ header nav a:hover{background:var(--line)}
 .tags .tag{margin:0}
 .gh{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;background:var(--deep);color:#fff;text-decoration:none}
 .gh svg{width:16px;height:16px;fill:currentColor}
-a.gh:hover{background:#13762f}
 .tag{display:inline-block;background:var(--lime);color:#173d0f;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 .app h3{font-size:clamp(30px,3.4vw,42px)}
 .app .url{display:inline-block;margin:8px 0 16px;font-weight:700;font-size:17px}
@@ -293,7 +292,7 @@ const el=document.getElementById('apps');
 el.innerHTML=apps.map((a,i)=>`
  <article class="app">
   <div class="info">
-   <div class="tags"><span class="tag">${a.tag}</span>${a.repo?(a.pub?`<a class="gh" href="https://github.com/${a.repo}" rel="noopener" title="Ada di GitHub Pages: ${a.repo}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Ada di GitHub Pages</a>`:`<span class="gh" title="Ada di GitHub Pages"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Ada di GitHub Pages</span>`):''}</div>
+   <div class="tags"><span class="tag">${a.tag}</span>${a.repo?`<span class="gh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Ada di GitHub Pages</span>`:''}</div>
    <h3>${a.name}</h3>
    <a class="url" href="${a.url}" rel="noopener">${a.url.replace('https://','')}</a>
    <p>${a.desc}</p>
