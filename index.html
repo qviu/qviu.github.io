@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QViu</title>
-<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, seperti buy.id untuk domain, pulsa, dan hosting, toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lapak.id untuk halaman web lapak offline, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, snpmb.com untuk info masuk PTN, Nggak. untuk jurnal penolakan kebiasaan, mandarin.id dan korean.id untuk belajar bahasa, privat.id untuk pesan rahasia, Vegan.id dan Vegetarian.id untuk panduan pola makan nabati, serta saya.ng untuk kartu nama digital. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
+<meta name="claude:search" content="Situs portofolio QViu (Quick View) yang menampilkan aplikasi web buatan QViu beserta screenshot dan deskripsinya, juga situs klien seperti gereja.info dan deuterokanonika.com, seperti buy.id untuk domain, pulsa, dan hosting, toko.info untuk cek harga suku cadang, e-Buy untuk isi ulang pulsa dan produk digital, Michael.asia untuk review produk, lapak.id untuk halaman web lapak offline, lokapasar.com untuk jual beli produk lokal, MALANG.INFO sebagai direktori Kota Malang, TahuTelor.com untuk panduan kuliner tahu telor, snpmb.com untuk info masuk PTN, Nggak. untuk jurnal penolakan kebiasaan, mandarin.id dan korean.id untuk belajar bahasa, privat.id untuk pesan rahasia, Vegan.id dan Vegetarian.id untuk panduan pola makan nabati, serta saya.ng untuk kartu nama digital. Pengunjung menggeser galeri screenshot ponsel dan desktop setiap aplikasi lalu membuka situsnya. Bernuansa hijau daun dan kuning lime mengikuti logo Q berbentuk daun.">
 <meta name="description" content="QViu membuat aplikasi web yang ringan dan berguna untuk pengguna Indonesia. Lihat screenshot dan penjelasan setiap aplikasi.">
 <link rel="icon" href="img/q.png" type="image/png">
 <link rel="apple-touch-icon" href="img/q.png">
@@ -98,6 +98,15 @@ header nav a:hover{background:var(--line)}
 .nav-g{display:flex;gap:8px;justify-content:flex-end}
 .nav-g button{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
 .nav-g button:hover{border-color:var(--green)}
+.clients{border-top:2px solid var(--line);padding-top:clamp(28px,4vw,52px)}
+.clients h3{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+.cl-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cl{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:20px;border-radius:18px;border:2px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none}
+.cl:hover{border-color:var(--green)}
+.cl b{font:900 24px/1.1 Nunito,sans-serif}
+.cl small{font-weight:700;font-size:16px;color:var(--green)}
+.klien{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;background:var(--deep);color:#fff}
+.klien svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* about */
 .about{background:var(--deep);color:#eef7d4}
@@ -182,6 +191,13 @@ footer a{color:var(--lime)}
    <p>Geser galeri untuk melihat tampilan di ponsel dan desktop. Screenshot diambil langsung dari aplikasinya, Desember 2026. Tanda <b>GitHub</b>: <span id="repo-count"></span>.</p>
   </div>
   <div id="apps"></div>
+  <div class="clients">
+   <h3>Situs klien yang pernah kami buat</h3>
+   <div class="cl-list">
+   <a class="cl" href="https://gereja.info" rel="noopener"><span class="klien"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Situs klien</span><b>gereja.info</b><small>Kunjungi situs ↗</small></a>
+   <a class="cl" href="https://deuterokanonika.com" rel="noopener"><span class="klien"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Situs klien</span><b>deuterokanonika.com</b><small>Kunjungi situs ↗</small></a>
+   </div>
+  </div>
  </div>
 </section>
 
